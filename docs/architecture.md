@@ -16,7 +16,8 @@ browser -> frontend (UI + BFF) -> backend -> database
 
 The server side of the frontend is a backend for frontend (BFF).
 
-- The browser talks to the BFF, never directly to the backend.
+- The browser talks to the BFF, never directly to the backend. Its API calls go to
+  `/api` on the frontend's own origin; the BFF calls the backend where needed.
 - The backend API describes the domain, not screens. The BFF combines and shapes
   data for each screen.
 - The BFF has no business rules and no database.

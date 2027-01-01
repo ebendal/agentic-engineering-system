@@ -8,7 +8,7 @@ It contains example code only, with no real domain logic or business rules.
 ## Status
 
 Early setup. The structure is in place and the
-[tech stack](docs/decisions/0001-tech-stack.md) is chosen. There is nothing to run yet.
+[tech stack](docs/decisions/README.md) is chosen. There is nothing to run yet.
 
 ## Principles
 

@@ -1,11 +1,14 @@
 # Decisions
 
-One short file per significant choice, named `NNNN-short-title.md`.
+One file per significant choice, named `NNNN-short-title.md`. Keep it to one
+screen: include a line only if leaving it out could lead to a different decision later.
 To reverse a decision, add a new one and mark the old one as superseded.
 
 ## Index
 
-- [0001: Tech stack](0001-tech-stack.md)
+- [0001: Kotlin, Spring Boot and PostgreSQL for the backend](0001-backend-stack.md)
+- [0002: Next.js for the frontend and BFF](0002-nextjs-frontend-and-bff.md)
+- [0003: OpenAPI as the contract between the apps](0003-openapi-contract.md)
 
 ## Template
 
@@ -22,5 +25,7 @@ What makes this choice necessary?
 What did we choose?
 
 ## Consequences
-What gets easier, what gets harder, and which alternatives did we reject?
+About three points: what gets easier, what gets harder.
+
+Rejected: the alternatives, and why.
 ```
