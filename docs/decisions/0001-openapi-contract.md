@@ -1,4 +1,4 @@
-# 0003: OpenAPI as the contract between the apps
+# 0001: OpenAPI as the contract between the apps
 
 Status: accepted
 Date: 2027-01-01

@@ -1,4 +1,4 @@
-# 0004: Strict hexagonal architecture in the backend
+# 0002: Strict hexagonal architecture
 
 Status: accepted
 Date: 2027-01-01

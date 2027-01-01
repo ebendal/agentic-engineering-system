@@ -7,8 +7,8 @@ It contains example code only, with no real domain logic or business rules.
 
 ## Status
 
-Early setup. The structure is in place and the
-[tech stack](docs/decisions/README.md) is chosen. There is nothing to run yet.
+Early setup. The structure is in place and the tech stack is chosen.
+There is nothing to run yet.
 
 ## Principles
 
@@ -25,7 +25,7 @@ Early setup. The structure is in place and the
 | [`apps/backend`](apps/backend/README.md) | API, database, scheduled jobs, events |
 | [`contracts`](contracts/README.md) | API schema shared by both apps |
 | [`docs/architecture.md`](docs/architecture.md) | The system as it is now |
-| [`docs/decisions`](docs/decisions/README.md) | Why we made significant choices |
+| [`docs/decisions`](docs/decisions/README.md) | Why we made choices that affect both apps |
 | [`AGENTS.md`](AGENTS.md) | Instructions for coding agents |
 
 ## Roadmap

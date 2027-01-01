@@ -1,9 +1,9 @@
 # Backend architecture
 
 A strict hexagonal architecture. The reasons are in decisions
-[0004](../../docs/decisions/0004-hexagonal-backend.md),
-[0005](../../docs/decisions/0005-backend-test-strategy.md) and
-[0006](../../docs/decisions/0006-typed-results.md).
+[0002](decisions/0002-hexagonal-architecture.md),
+[0003](decisions/0003-test-strategy.md) and
+[0004](decisions/0004-typed-results.md).
 
 Nothing is implemented yet; this is the structure the code will follow.
 
