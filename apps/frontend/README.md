@@ -1,6 +1,7 @@
 # Frontend
 
-The user interface, including server-side rendering. It gets its data through the
-backend API and never accesses the database.
+The user interface and its backend for frontend (BFF). It renders on the server
+first, gets its data through the backend API and never accesses the database.
+See the [BFF boundaries](../../docs/architecture.md#bff).
 
-Stack: TypeScript with React Router in framework mode ([decision 0001](../../docs/decisions/0001-tech-stack.md)).
+Stack: TypeScript with Next.js ([decision 0001](../../docs/decisions/0001-tech-stack.md)).

@@ -21,7 +21,7 @@ Early setup. The structure is in place and the
 
 | Path | Purpose |
 | --- | --- |
-| [`apps/frontend`](apps/frontend/README.md) | UI and server-side rendering |
+| [`apps/frontend`](apps/frontend/README.md) | UI and backend for frontend (BFF) |
 | [`apps/backend`](apps/backend/README.md) | API, database, scheduled jobs, events |
 | [`contracts`](contracts/README.md) | API schema shared by both apps |
 | [`docs/architecture.md`](docs/architecture.md) | The system as it is now |
