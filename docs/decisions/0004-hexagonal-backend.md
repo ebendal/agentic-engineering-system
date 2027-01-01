@@ -11,8 +11,10 @@ models, also when agents write most of the code.
 ## Decision
 
 The core holds the domain, business rules and ports. Adapters depend on the core,
-never the reverse. Core and adapters are packages in one Maven module, and
-ArchUnit enforces the rules with an allow-list for the core.
+never the reverse. Core and adapters are packages in one Maven module.
+
+ArchUnit enforces the rules: an allow-list for the core, no dependencies between
+adapters, and only its own technology in each adapter.
 
 Spring is allowed in the core only for `@Service` and `@Transactional`. What must
 succeed or fail together is a business rule; how that happens is up to an adapter.

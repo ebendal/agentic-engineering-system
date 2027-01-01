@@ -41,9 +41,16 @@ adapter that uses it.
 | Rule | Text is blank or too long | Core, returned as a typed result |
 
 Both end up as an error response, translated by the adapter. The core does not
-rely on the contract, because jobs and events do not pass through it.
+rely on any contract: its rules hold for every adapter that calls it.
 
 ## Transactions
 
-The core decides what belongs together with `@Transactional`; the adapter provides
-the transaction. It covers the database only, not HTTP calls or messages.
+The core decides what belongs together with `@Transactional`. Each adapter decides
+what taking part means, and what it does on a rollback:
+
+- Database: roll back the changes.
+- Messaging: do not acknowledge the message.
+- HTTP client: send a compensating call, such as cancelling the job it started.
+
+Only the database undoes its work by itself. Other adapters must implement their
+reaction, and a compensating call can fail too.

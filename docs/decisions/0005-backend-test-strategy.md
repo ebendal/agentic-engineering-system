@@ -20,7 +20,7 @@ All three run during the build, with Testcontainers where infrastructure is need
 
 ## Consequences
 
-- Most functional flows are covered by tests that start nothing.
+- Most functional flows are covered by tests that need no infrastructure.
 - Refactoring inside the core rarely breaks tests.
 - The build needs Docker.
 
