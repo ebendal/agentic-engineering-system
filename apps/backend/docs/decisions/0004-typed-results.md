@@ -1,4 +1,4 @@
-# 0006: Typed results for expected failures
+# 0004: Typed results for expected failures
 
 Status: accepted
 Date: 2027-01-01

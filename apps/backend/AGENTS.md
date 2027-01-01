@@ -1,6 +1,6 @@
 # Backend agent guide
 
-Read [ARCHITECTURE.md](ARCHITECTURE.md) before adding a package, port or adapter.
+Read [the architecture](docs/architecture.md) before adding a package, port or adapter.
 
 ## Core
 

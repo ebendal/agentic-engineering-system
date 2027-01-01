@@ -1,4 +1,4 @@
-# 0002: Next.js for the frontend and BFF
+# 0001: Next.js for the frontend and BFF
 
 Status: accepted
 Date: 2027-01-01

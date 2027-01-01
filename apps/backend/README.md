@@ -3,9 +3,9 @@
 The API for the frontend, the database, scheduled jobs and event handling.
 These share one codebase and can run as separate processes.
 
-- [Architecture](ARCHITECTURE.md): how the code is structured
+- [Architecture](docs/architecture.md): how the code is structured
 - [Agent guide](AGENTS.md): rules for coding agents
-- [Decisions](../../docs/decisions/README.md): why it is built this way
+- [Decisions](docs/decisions): why it is built this way
 
 ## Status
 
