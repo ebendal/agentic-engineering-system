@@ -7,8 +7,8 @@ It contains example code only, with no real domain logic or business rules.
 
 ## Status
 
-Early setup. The structure is in place; the tech stack has not been chosen and
-there is nothing to run yet.
+Early setup. The structure is in place and the
+[tech stack](docs/decisions/0001-tech-stack.md) is chosen. There is nothing to run yet.
 
 ## Principles
 
