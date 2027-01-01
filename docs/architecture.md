@@ -10,7 +10,8 @@ browser -> frontend (UI + BFF) -> backend -> database
 
 - The frontend and backend are deployed independently.
 - They communicate only through the API described in [contracts](../contracts/README.md).
-- Only the backend accesses the database.
+- Only the backend accesses the database. Its structure is described in the
+  [backend architecture](../apps/backend/ARCHITECTURE.md).
 
 ## BFF
 
